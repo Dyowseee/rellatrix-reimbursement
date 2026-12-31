@@ -1,0 +1,10 @@
+node_modules/
+.next/
+.env*
+*.bak
+*.bak2
+fix-sheet.js
+fix-tester.js
+check-token.js
+test-google-auth.cjs
+List_of_employee.txt

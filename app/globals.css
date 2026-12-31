@@ -1,0 +1,12 @@
+@import url("https://fonts.googleapis.com/css2?family=Platypi:wght@400;700&display=swap");
+* { box-sizing: border-box; margin: 0; font-family: Platypi, Georgia, serif; }
+body { background: #101515; color: #f4f6f6; padding: 24px 10px; color-scheme: dark; }
+main { max-width: 700px; margin: auto; background: #161c1c; border-radius: 20px; padding: 24px 16px; }
+h1 { font-size: 22px; margin-bottom: 16px; }
+fieldset { border: 1px solid #333d3d; border-radius: 12px; padding: 14px; margin-bottom: 14px; }
+legend { color: #d94e1f; font-weight: 700; padding: 0 6px; }
+label { display: block; font-size: 13px; margin-bottom: 10px; }
+input { display: block; width: 100%; margin-top: 4px; padding: 11px; border-radius: 8px; border: 1px solid #333d3d; background: #0c1010; color: inherit; }
+button { width: 100%; padding: 14px; border: 0; border-radius: 10px; background: #d94e1f; color: #fff; font-weight: 700; cursor: pointer; }
+button:disabled { opacity: .5; }
+p { margin: 12px 0; line-height: 1.6; }
